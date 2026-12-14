@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/PointLedger.Api/PointLedger.Api.csproj" />
+    <Project Path="src/PointLedger.Application/PointLedger.Application.csproj" />
+    <Project Path="src/PointLedger.Domain/PointLedger.Domain.csproj" />
+    <Project Path="src/PointLedger.Infrastructure/PointLedger.Infrastructure.csproj" />
+  </Folder>
+</Solution>
