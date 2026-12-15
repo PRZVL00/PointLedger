@@ -31,7 +31,7 @@ namespace PointLedger.Infrastructure.Persistence
             {
                e.Property(x => x.RowVersion).IsRowVersion();
                e.HasIndex(x => x.UserId).IsUnique();
-                e.HasOne(x => x.User).WithOne().HasForeignKey<Wallet>(x => x.UserId);
+               e.HasOne(x => x.User).WithOne().HasForeignKey<Wallet>(x => x.UserId);
             });
         }
     }
