@@ -1,4 +1,7 @@
-﻿namespace PointLedger.Domain.Entities
+﻿using PointLedger.Domain.Enums;
+using PointLedger.Domain.Exceptions;
+
+namespace PointLedger.Domain.Entities
 {
     public class Wallet
     {
@@ -9,4 +12,5 @@
         public byte[] RowVersion { get; set; } = null!;
         public DateTimeOffset CreatedAt { get; set; }
     }
+
 }
