@@ -7,16 +7,78 @@
   </PropertyGroup>
 
   <ItemGroup>
+    <Compile Include="obj\Debug\net10.0\.NETCoreApp,Version=v10.0.AssemblyAttributes.cs" />
+    <Compile Include="obj\Debug\net10.0\PointLedger.Api.AssemblyInfo.cs" />
+    <Compile Include="obj\Debug\net10.0\PointLedger.Api.GlobalUsings.g.cs" />
+    <Compile Include="obj\Debug\net10.0\PointLedger.Api.MvcApplicationPartsAssemblyInfo.cs" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Content Include="bin\Debug\net10.0\appsettings.Development.json" />
+    <Content Include="bin\Debug\net10.0\appsettings.json" />
+    <Content Include="bin\Debug\net10.0\PointLedger.Api.deps.json" />
+    <Content Include="bin\Debug\net10.0\PointLedger.Api.runtimeconfig.json" />
+    <Content Include="bin\Debug\net10.0\PointLedger.Api.staticwebassets.endpoints.json" />
+    <Content Include="obj\Debug\net10.0\PointLedger.Api.csproj.FileListAbsolute.txt" />
+    <Content Include="obj\Debug\net10.0\PointLedger.Api.sourcelink.json" />
+    <Content Include="obj\Debug\net10.0\rjsmcshtml.dswa.cache.json" />
+    <Content Include="obj\Debug\net10.0\rjsmrazor.dswa.cache.json" />
+    <Content Include="obj\Debug\net10.0\rpswa.dswa.cache.json" />
+    <Content Include="obj\Debug\net10.0\staticwebassets.build.endpoints.json" />
+    <Content Include="obj\Debug\net10.0\staticwebassets.build.json" />
+    <Content Include="obj\Debug\net10.0\staticwebassets.removed.txt" />
+    <Content Include="obj\PointLedger.Api.csproj.nuget.dgspec.json" />
+    <Content Include="obj\project.assets.json" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <None Include="bin\Debug\net10.0\Microsoft.AspNetCore.OpenApi.dll" />
+    <None Include="bin\Debug\net10.0\Microsoft.OpenApi.dll" />
+    <None Include="bin\Debug\net10.0\PointLedger.Api.dll" />
+    <None Include="bin\Debug\net10.0\PointLedger.Api.exe" />
+    <None Include="bin\Debug\net10.0\PointLedger.Api.pdb" />
+    <None Include="bin\Debug\net10.0\PointLedger.Application.dll" />
+    <None Include="bin\Debug\net10.0\PointLedger.Application.pdb" />
+    <None Include="bin\Debug\net10.0\PointLedger.Domain.dll" />
+    <None Include="bin\Debug\net10.0\PointLedger.Domain.pdb" />
+    <None Include="bin\Debug\net10.0\PointLedger.Infrastructure.dll" />
+    <None Include="bin\Debug\net10.0\PointLedger.Infrastructure.pdb" />
+    <None Include="obj\Debug\net10.0\apphost.exe" />
+    <None Include="obj\Debug\net10.0\PointLed.493B67EB.Up2Date" />
+    <None Include="obj\Debug\net10.0\PointLedger.Api.AssemblyInfoInputs.cache" />
+    <None Include="obj\Debug\net10.0\PointLedger.Api.assets.cache" />
+    <None Include="obj\Debug\net10.0\PointLedger.Api.csproj.AssemblyReference.cache" />
+    <None Include="obj\Debug\net10.0\PointLedger.Api.csproj.CoreCompileInputs.cache" />
+    <None Include="obj\Debug\net10.0\PointLedger.Api.dll" />
+    <None Include="obj\Debug\net10.0\PointLedger.Api.GeneratedMSBuildEditorConfig.editorconfig" />
+    <None Include="obj\Debug\net10.0\PointLedger.Api.genruntimeconfig.cache" />
+    <None Include="obj\Debug\net10.0\PointLedger.Api.MvcApplicationPartsAssemblyInfo.cache" />
+    <None Include="obj\Debug\net10.0\PointLedger.Api.pdb" />
+    <None Include="obj\Debug\net10.0\refint\PointLedger.Api.dll" />
+    <None Include="obj\Debug\net10.0\ref\PointLedger.Api.dll" />
+    <None Include="obj\Debug\net10.0\staticwebassets.build.json.cache" />
+    <None Include="obj\Debug\net10.0\swae.build.ex.cache" />
+    <None Include="obj\PointLedger.Api.csproj.nuget.g.props" />
+    <None Include="obj\PointLedger.Api.csproj.nuget.g.targets" />
+    <None Include="obj\project.nuget.cache" />
+  </ItemGroup>
+
+  <ItemGroup>
     <PackageReference Include="Microsoft.AspNetCore.OpenApi" Version="10.0.11" />
     <PackageReference Include="Microsoft.EntityFrameworkCore.Design" Version="10.0.*">
       <IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
       <PrivateAssets>all</PrivateAssets>
     </PackageReference>
+    <PackageReference Include="Swashbuckle.AspNetCore.SwaggerUI" Version="10.*" />
   </ItemGroup>
 
   <ItemGroup>
     <ProjectReference Include="..\PointLedger.Application\PointLedger.Application.csproj" />
     <ProjectReference Include="..\PointLedger.Infrastructure\PointLedger.Infrastructure.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Folder Include="obj\Debug\net10.0\staticwebassets\" />
   </ItemGroup>
 
 </Project>
