@@ -24,7 +24,7 @@ namespace PointLedger.Infrastructure.Persistence
                 e.Property(x => x.LastName).HasMaxLength(100).IsRequired();
                 e.Property(x => x.Email).HasMaxLength(254).IsRequired();
                 e.HasIndex(x => x.Email).IsUnique();
-                e.Property(x => x.ContactNumber).HasMaxLength(11).IsRequired();
+                e.Property(x => x.ContactNumber).HasMaxLength(20).IsRequired();
             });
 
             b.Entity<Wallet>(e =>

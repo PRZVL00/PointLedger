@@ -7,7 +7,7 @@ var builder = WebApplication.CreateBuilder(args);
 
 // Add services to the container.
 builder.Services.AddDbContext<PointLedgerDbContext>(options =>
-    options.UseSqlServer(builder.Configuration.GetConnectionString("Dfault")));
+    options.UseSqlServer(builder.Configuration.GetConnectionString("Default")));
 builder.Services.AddScoped<IAppDbContext>(sp => sp.GetRequiredService<PointLedgerDbContext>());
 builder.Services.AddScoped<IWalletService, WalletService>();
 
