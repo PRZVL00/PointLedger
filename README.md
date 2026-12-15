@@ -6,4 +6,4 @@ Designed for membership communities such as churches, schools, and clubs.
 
 **Status:** in development (Milestone 1)
 
-**Planned tech stack:** .NET 8, ASP.NET Core Web API, EF Core, SQL Server
+**Planned tech stack:** .NET 10, ASP.NET Core Web API, EF Core, SQL Server
