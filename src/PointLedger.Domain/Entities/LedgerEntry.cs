@@ -11,7 +11,7 @@ namespace PointLedger.Domain.Entities
         public long Amount { get; set; }
         public long BalanceAfter { get; set; }
         public string? Description { get; set; }
-        public int CreatedByUserId { get; set; }
+        public int? CreatedByUserId { get; set; }
         public User User { get; set; } = null!;
         public DateTimeOffset CreatedAt { get; set; }
     }

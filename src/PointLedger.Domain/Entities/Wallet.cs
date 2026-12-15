@@ -11,6 +11,45 @@ namespace PointLedger.Domain.Entities
         public long Balance { get; set; }
         public byte[] RowVersion { get; set; } = null!;
         public DateTimeOffset CreatedAt { get; set; }
+
+        public LedgerEntry Earn(long amount, string? description = null, int? CreatedByUserId = null)
+        {
+            if (amount < 0)
+                throw new InvalidAmountException(amount);
+
+            Balance += amount;
+
+            return new LedgerEntry
+            {
+                WalletId = Id,
+                Type = LedgerEntryType.Earn,
+                Amount = amount,
+                BalanceAfter = Balance,
+                Description = description,
+                CreatedByUserId = CreatedByUserId,
+                CreatedAt = DateTimeOffset.UtcNow
+            };
+        }
+
+        public LedgerEntry Spend(long amount, string? description = null, int? CreatedByUserId = null)
+        {
+            if (amount < 0)
+                throw new InvalidAmountException(amount);
+            if (Balance < amount)
+                throw new InsufficientPointsException(Balance, amount);
+
+            Balance -= amount;
+            return new LedgerEntry
+            {
+                WalletId = Id,
+                Type = LedgerEntryType.Spend,
+                Amount = amount,
+                BalanceAfter = Balance,
+                Description = description,
+                CreatedByUserId = CreatedByUserId,
+                CreatedAt = DateTimeOffset.UtcNow
+            };
+        }
     }
 
 }
