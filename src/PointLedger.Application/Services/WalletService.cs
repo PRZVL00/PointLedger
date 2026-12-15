@@ -1,12 +1,8 @@
-﻿using System;
-using System.Collections.Generic;
-using System.Text;
-using Microsoft.EntityFrameworkCore;
+﻿using Microsoft.EntityFrameworkCore;
 using PointLedger.Application.Abstractions;
 using PointLedger.Application.Dtos;
 using PointLedger.Application.Exceptions;
 using PointLedger.Domain.Entities;
-using PointLedger.Domain.Enums;
 
 namespace PointLedger.Application.Services
 {
@@ -33,6 +29,8 @@ namespace PointLedger.Application.Services
                 LastName = request.LastName.Trim(),
                 Email = email,
                 ContactNumber = request.ContactNumber.Trim(),
+                PasswordHash = "hashed_password", // In a real application, you would hash the password
+                IsActive = true,
                 CreatedAt = now
             };
 

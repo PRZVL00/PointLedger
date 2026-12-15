@@ -1,7 +1,4 @@
-﻿using System;
-using System.Collections.Generic;
-using System.Text;
-using PointLedger.Application.Dtos;
+﻿using PointLedger.Application.Dtos;
 
 namespace PointLedger.Application.Services
 {

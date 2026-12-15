@@ -1,9 +1,4 @@
-﻿using System;
-using System.Collections.Generic;
-using System.Text;
-using PointLedger.Domain.Entities;  
-
-namespace PointLedger.Domain.Entities
+﻿namespace PointLedger.Domain.Entities
 {
     public class Wallet
     {

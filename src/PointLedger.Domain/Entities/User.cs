@@ -1,11 +1,8 @@
-﻿using System;
-using System.Collections.Generic;
-using System.Text;
-using PointLedger.Domain.Enums;
+﻿using PointLedger.Domain.Enums;
 
 namespace PointLedger.Domain.Entities
 {
-   public class User
+    public class User
     {
         public int Id { get; set; }
         public string Username { get; set; } = string.Empty;

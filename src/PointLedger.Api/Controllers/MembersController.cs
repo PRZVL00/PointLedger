@@ -1,7 +1,7 @@
 ﻿using Microsoft.AspNetCore.Mvc;
 using PointLedger.Application.Dtos;
-using PointLedger.Application.Services;
 using PointLedger.Application.Exceptions;
+using PointLedger.Application.Services;
 
 namespace PointLedger.Api.Controllers
 {
@@ -15,7 +15,7 @@ namespace PointLedger.Api.Controllers
             try
             {
                 var member = await service.CreateMemberAsync(request, ct);
-                return CreatedAtAction("Get", "Wallets", new { id = member.WalletId}, member);
+                return CreatedAtAction("Get", "Wallets", new { id = member.WalletId }, member);
             }
             catch (DuplicateMemberException ex)
             {
