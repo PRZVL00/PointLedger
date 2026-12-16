@@ -5,4 +5,7 @@
     <Project Path="src/PointLedger.Domain/PointLedger.Domain.csproj" />
     <Project Path="src/PointLedger.Infrastructure/PointLedger.Infrastructure.csproj" />
   </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/PointLedger.UnitTests/PointLedger.UnitTests.csproj" />
+  </Folder>
 </Solution>

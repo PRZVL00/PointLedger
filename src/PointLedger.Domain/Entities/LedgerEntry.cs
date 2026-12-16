@@ -12,7 +12,7 @@ namespace PointLedger.Domain.Entities
         public long BalanceAfter { get; set; }
         public string? Description { get; set; }
         public int? CreatedByUserId { get; set; }
-        public User User { get; set; } = null!;
+        public User? CreatedByUser { get; set; } = null!;
         public DateTimeOffset CreatedAt { get; set; }
     }
 }

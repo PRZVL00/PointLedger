@@ -26,14 +26,14 @@ namespace PointLedger.Domain.Entities
                 Amount = amount,
                 BalanceAfter = Balance,
                 Description = description,
-                CreatedByUserId = CreatedByUserId,
+                CreatedByUserId = createdByUserId,
                 CreatedAt = DateTimeOffset.UtcNow
             };
         }
 
-        public LedgerEntry Spend(long amount, string? description = null, int? CreatedByUserId = null)
+        public LedgerEntry Spend(long amount, string? description = null, int? createdByUserId = null)
         {
-            if (amount < 0)
+            if (amount <= 0)
                 throw new InvalidAmountException(amount);
             if (Balance < amount)
                 throw new InsufficientPointsException(Balance, amount);
@@ -46,7 +46,7 @@ namespace PointLedger.Domain.Entities
                 Amount = amount,
                 BalanceAfter = Balance,
                 Description = description,
-                CreatedByUserId = CreatedByUserId,
+                CreatedByUserId = createdByUserId,
                 CreatedAt = DateTimeOffset.UtcNow
             };
         }
