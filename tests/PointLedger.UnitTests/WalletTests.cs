@@ -7,7 +7,7 @@ namespace PointLedger.UnitTests
     public class WalletTests
     {
         [Fact]
-        public void Earn_ValidAmmount_IncreaseBalance()
+        public void Earn_ValidAmount_IncreasesBalance()
         {
             var wallet = new Wallet { Id = 1 };
 
