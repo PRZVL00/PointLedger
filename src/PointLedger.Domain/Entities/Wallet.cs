@@ -8,13 +8,13 @@ namespace PointLedger.Domain.Entities
         public int Id { get; set; }
         public int UserId { get; set; }
         public User User { get; set; } = null!;
-        public long Balance { get; set; }
+        public long Balance { get; private set; }
         public byte[] RowVersion { get; set; } = null!;
         public DateTimeOffset CreatedAt { get; set; }
 
-        public LedgerEntry Earn(long amount, string? description = null, int? CreatedByUserId = null)
+        public LedgerEntry Earn(long amount, string? description = null, int? createdByUserId = null)
         {
-            if (amount < 0)
+            if (amount <= 0)
                 throw new InvalidAmountException(amount);
 
             Balance += amount;
